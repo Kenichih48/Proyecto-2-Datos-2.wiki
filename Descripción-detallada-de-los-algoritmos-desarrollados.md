@@ -1,6 +1,29 @@
 ## Algoritmo de Pathfinding A*
 Se desarrollo un algoritmo que, recibiendo una matriz, calcula un camino del punto inicial hasta el punto requerido utilizando pathfinding A*. Eso se hace primero calculando los valores de H para cada uno de los elementos de la matriz, luego obteniendo la posicion incial y desde este punto calculando los valores correspondientes a G y F para los nodos adyacentes al nodo actual. Una vez calculados todos estos valores, se añaden los nodos a la lista de nodos abiertos y se mueve a la siguiente posicion la cual se agrega a los nodos cerrados, lo que se hace de forma recursiva hasta llegar al punto requerido. 
 
+```c++
+void checkSurrounding(){ 
+    for(int i = currentY-1; i < currentY+1;i++){
+        List currentList = this->field.at(i);
+        for (int j = currentX-1; i < currentX + 1; i++){
+            Node currentNode = currentList.at(i);
+            if(i < currentY && j != currentX ){
+                currentNode.setG(14);
+            } else if(i < currentY && j == currentX ){
+                currentNode.setG(10);
+            } else if(i == cuerrentY){
+                currentNode.setG(10);
+            } else if(i > currentY && j != currentX ){
+                currentNode.setG(14);
+            } else if(i > currentY && j == currentX ){
+                currentNode.setG(10);
+            }
+            currentNode.setF(currentNode.getG() + currentNode.getH());
+            this->openList.append(currentNode)
+        }
+    }
+}
+```
 ## Algoritmo de Backtracking
 Utilizando backtracking, se calculaba la ruta del tiro de la computadora, utilizando la primera ruta encontrada. El algoritmo es recursivo y va lo más lejos posible en cada ruta hasta llegar a un punto de bloqueo y si ve que la ruta de fijo no llegará al final, se devolverá y probará una ruta alternativa. En resumen, probará cada ruta metódicamente hasta encontrar una que funcione. En este caso se utilizó una versión especializada del backtracking para laberintos, donde se toman los lugares que tienen jugadores como ocupados, y los demás lugares como abiertos, el marco de cada equipo.
 
