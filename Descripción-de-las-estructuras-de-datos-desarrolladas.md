@@ -4,6 +4,7 @@ Se hace uso de la estructura predefenida en c++ llamada vector para almacenar va
 ``` c++
 #include <vector>
 vector <int> listDividers;
+...
 ```
 
 En donde se almacenaban y accesaban todos las variables necesarias para poder armar la matriz de la imagen en el Genetic Puzzle, poder aleatorizar la piezas de la matriz y que la imagen quedara distorsionada para poder aplicar el algoritmo genetico y organizar las piezas.
@@ -42,7 +43,7 @@ public:
     void delAll();
     void print();
 };
-
+...
 ```
 La informacion almacenada en los nodos de la lista doblemente enlazada fue utilizada, en el caso del Genetic Puzzle, para tener control de todas las generaciones y su requerida informacion como lista de fitness y lista de posiciones de las imagenes, lista de mutaciones, entre otras
 
