@@ -1,9 +1,8 @@
 ## Algoritmo de Pathfinding A*
 ## Algoritmo de Backtracking
 ## Algoritmo Genetico
-Se desarrollo un algoritmo genetico que se encargara de recibir una matriz de una imagen desordenada y por medio de mutaciones y cruces el algoritmo es capaz de elegir las mejores mutaciones y cruces en una generacion para poder ordenar la imagen a la imagen original.
+Se desarrollo un algoritmo genetico que se encargara de recibir una matriz de una imagen desordenada y por medio de mutaciones y cruces el algoritmo es capaz de elegir las mejores mutaciones y cruces en una generacion para poder ordenar la imagen a la imagen original. El crossover se basa en agarrar las imagenes con posiciones muy cercanas a la original y cambiarlas para que se asemeje mas la imagen original en la matriz, mientras que la mutacion se basa en cambiar aleatoriamente dos imagenes de posiciones.
 ```c++
-
 //Functions of the genetic algorithm
 void sortFitness(List<MatrixNode<int>*>* list)
 void loadFitness(Matrix<int>* matrix)
@@ -31,6 +30,7 @@ loadFitness(listGenerations->getDataPos(generation));
 ...
 ```
 ### Algoritmo para partir y desordenar la imagen del Genetic Puzzle
+Se desarrollo un algoritmo que se encargara de recibir la cantidad de piezas que se requiere partir la imagen y crear una matriz con las piezas creadas y desordenas para que el algoritmo genetico se encargara de ordenarlas y que el algoritmo de dibujar la matriz pudiera leer dicha matriz de piezas. 
 ```c++
 Matrix<int>* utility(int num, Matrix<int> *matrix)
 {
@@ -63,7 +63,7 @@ Matrix<int>* utility(int num, Matrix<int> *matrix)
 ...
 ```
 ### Algoritmo para leer una matriz de una imagen y desplegarla en pantalla
-
+Se desarrollo un algoritmo que recibiera una matriz y desplagara en pantalla dicha matriz con la imagen establecida por el usuario. Dicho algoritmo se encarga de leer las posiciones de las piezas de la imagen y desplegarlas en su orden dado por la matriz, en la matriz visible de imagenes (interfaz grafica).
 ```c++
 void loadPuzzle(Matrix<int>* matrix)
 {
@@ -93,4 +93,5 @@ for (int i = 0; i < puzzleMap.size(); i++) {
          window.draw(p->piece);
     }
 }
+...
 ```
