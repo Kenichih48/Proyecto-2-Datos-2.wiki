@@ -4,7 +4,7 @@
 Se desarrollo un algoritmo genetico que se encargara de recibir una matriz de una imagen desordenada y por medio de mutaciones y cruces el algoritmo es capaz de elegir las mejores mutaciones y cruces en una generacion para poder ordenar la imagen a la imagen original.
 ```c++
 
-//Functiones of the genetic algorithm
+//Functions of the genetic algorithm
 void sortFitness(List<MatrixNode<int>*>* list)
 void loadFitness(Matrix<int>* matrix)
 Matrix<int>* crossover(Matrix<int>* matrix, List<MatrixNode<int>*>* list)
