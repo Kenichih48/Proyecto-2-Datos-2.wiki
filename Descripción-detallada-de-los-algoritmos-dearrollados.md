@@ -12,6 +12,7 @@ void mutation(int numPieces, Matrix<int>* matrix)
 
 //Crossover
 matrix = crossover(matrix,listFitness);
+
 //Mutation
 if(listMutations->getSize() != 0) {
     listMutations->delAll();
