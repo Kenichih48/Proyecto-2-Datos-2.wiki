@@ -1,5 +1,6 @@
 ## Algoritmo de Pathfinding A*
-a
+Se desarrollo un algoritmo que, recibiendo una matriz, calcula un camino del punto inicial hasta el punto requerido utilizando pathfinding A*. Eso se hace primero calculando los valores de H para cada uno de los elementos de la matriz, luego obteniendo la posicion incial y desde este punto calculando los valores correspondientes a G y F para los nodos adyacentes al nodo actual. Una vez calculados todos estos valores, se añaden los nodos a la lista de nodos abiertos y se mueve a la siguiente posicion la cual se agrega a los nodos cerrados, lo que se hace de forma recursiva hasta llegar al punto requerido. 
+
 ## Algoritmo de Backtracking
 Utilizando backtracking, se calculaba la ruta del tiro de la computadora, utilizando la primera ruta encontrada. El algoritmo es recursivo y va lo más lejos posible en cada ruta hasta llegar a un punto de bloqueo y si ve que la ruta de fijo no llegará al final, se devolverá y probará una ruta alternativa. En resumen, probará cada ruta metódicamente hasta encontrar una que funcione. En este caso se utilizó una versión especializada del backtracking para laberintos, donde se toman los lugares que tienen jugadores como ocupados, y los demás lugares como abiertos, el marco de cada equipo.
 
