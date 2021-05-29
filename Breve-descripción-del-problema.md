@@ -6,3 +6,5 @@ El BP game consiste de un juego como futbolin de mesa, donde el usuario toma tur
 ## Genetic Puzzle
 El genetic puzzle permite al usuario ingresar una imagen de su preferencia, para luego ser cortada en las partes indicadas. Una vez cortada, un algoritmo genetico se encarga de acomodar la piezas en su lugar correcto, de tal manera que se resuelva el rompecabezas. Las generaciones van siendo representados al usuario por medio de una interfaz grafica donde cada generacion muestra una mejora con respecto a la generacion anterior y se crean archivos XML para cada generacion.
 
+## Server
+Ambos el BP Game y el Genetic puzzle son parte del cliente que se comunica con un server, el cual maneja toda la logica de los algoritmos
