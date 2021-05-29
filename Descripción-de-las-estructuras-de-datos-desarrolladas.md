@@ -3,7 +3,6 @@ Se hace uso de la estructura predefenida en c++ llamada vector para almacenar va
 
 ``` c++
 #include <vector>
-
 vector <int> listDividers;
 ```
 
@@ -19,17 +18,13 @@ class List
 public:
     List();
     ~List();
-
-
     void addData(T);
     void delAll();
     void delData(T);
     void print();
-
     int getSize();
     T getDataPos(int);
     Node<T>* getHead();
-
 private:
     Node<T> *head;
     int numNodes;
@@ -42,11 +37,8 @@ public:
     Node();
     Node(T);
     ~Node();
-
     Node *next;
-
     T data;
-
     void delAll();
     void print();
 };
