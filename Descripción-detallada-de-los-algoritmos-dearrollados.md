@@ -12,8 +12,7 @@ El algoritmo como caso inicial siempre intentará ir en la dirección del marco 
 Una vez encontrado la solución, el algoritmo retornará la matriz solución, el cual contiene la ruta, y esta se mostrará en el cliente antes de tirar la bola por la ruta. En el caso de que la solución no exista, el algoritmo lo indicará, y significa que sin importar en qué dirección se lanza la bola, este no llegará al marco.
 
 Demostración de los intentos de ir en cada dirección e ir marcando cada nodo:
-c++
-```
+```c++
 // Revisar si el bloque ya es parte de la solución
           if (matriz[x][y] == 1)
               return false;
