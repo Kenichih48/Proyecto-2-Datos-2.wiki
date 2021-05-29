@@ -50,7 +50,6 @@ La informacion almacenada en los nodos de la lista doblemente enlazada fue utili
 ## Matrices
 Las matrices se utilizaron en varias ocasiones. La primera de estas fue como una representiación del mapa y sus jugadores, para lo cual se implementó una lista doblemente enlazada que guardara objetos con la información de cada casilla (si es un jugador, informacion para los algoritmos, entre otros) y otra que guardara listas y segundo se utilizo para en el Genetic Puzzle para guardar la informacion y posicion de las piezas asi como para poder desplegar las piezas en pantalla. Estas se pueden ver a continuación: 
 
-### Lista con nodos que guardan la información
 ``` c++
 class List{
     public:
