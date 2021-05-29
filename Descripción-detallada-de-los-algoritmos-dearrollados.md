@@ -21,29 +21,19 @@ Demostración de los intentos de ir en cada dirección e ir marcando cada nodo:
         matriz[x][y] = 1;
  
         //moverse hacia el marco del jugador
-        if (Backtrack(
-                tabla, x + 1, y, sol)
-            == true)
+        if (Backtrack(tabla, x + 1, y, matriz)== true)
             return true;
  
         //en caso de no poder ir hacia la izquierda, probar hacia abajo
-        if (Backtrack(
-                tabla, x, y + 1, sol)
-            == true)
+        if (Backtrack(tabla, x, y + 1, matriz) == true)
             return true;
-
-
        
         //probar en dirección el marco de la computadora
-        if (Backtrack(
-                tabla, x - 1, y, sol)
-            == true)
+        if (Backtrack(tabla, x - 1, y, matriz) == true)
             return true;
  
         //probar hacia abajo
-        if (Backtrack(
-                tabla, x, y - 1, sol)
-            == true)
+        if (Backtrack(tabla, x, y - 1, matriz) == true)
             return true;
  
         //en caso de que ninguna de las direcciones diera true, el bloque se marca que no es viable y se devuelve, haciendo "backtrack"
