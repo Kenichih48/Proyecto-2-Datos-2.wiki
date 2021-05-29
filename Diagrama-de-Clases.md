@@ -1,1 +1,1 @@
-![Diagrama de Clases](link del diagrama)
+![Diagrama de Clases](https://github.com/Kenichih48/Proyecto-2-Datos-2/blob/main/Diagrama%20de%20Clases%20Proyecto%202.png)
