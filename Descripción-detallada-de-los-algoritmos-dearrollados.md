@@ -63,7 +63,7 @@ Matrix<int>* utility(int num, Matrix<int> *matrix)
 ...
 ```
 ### Algoritmo para leer una matriz de una imagen y desplegarla en pantalla
-Se desarrollo un algoritmo que recibiera una matriz y desplagara en pantalla dicha matriz con la imagen establecida por el usuario. Dicho algoritmo se encarga de leer las posiciones de las piezas de la imagen y desplegarlas en su orden dado por la matriz, en la matriz visible de imagenes (interfaz grafica).
+Se desarrollo un algoritmo que recibiera una matriz y desplagara en pantalla dicha matriz con la imagen establecida por el usuario. Dicho algoritmo se encarga de leer las posiciones de las piezas de la imagen y desplegarlas en su orden dado por la matriz (interfaz grafica).
 ```c++
 void loadPuzzle(Matrix<int>* matrix)
 {
