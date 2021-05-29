@@ -48,8 +48,8 @@ public:
 La informacion almacenada en los nodos de la lista doblemente enlazada fue utilizada, en el caso del Genetic Puzzle, para tener control de todas las generaciones y su requerida informacion como lista de fitness y lista de posiciones de las imagenes, lista de mutaciones, entre otras
 
 ## Matrices
-Las matrices se utilizaron en varias ocasiones. La primera de estas fue como una representiación del mapa y sus jugadores, para lo cual se implementó una lista doblemente enlazada que guardara objetos con la información de cada casilla (si es un jugador, informacion para los algoritmos, entre otros) y otra que guardara listas. Estas se pueden ver acontinuación: 
-***
+Las matrices se utilizaron en varias ocasiones. La primera de estas fue como una representiación del mapa y sus jugadores, para lo cual se implementó una lista doblemente enlazada que guardara objetos con la información de cada casilla (si es un jugador, informacion para los algoritmos, entre otros) y otra que guardara listas y segundo se utilizo para en el Genetic Puzzle para guardar la informacion y posicion de las piezas asi como para poder desplegar las piezas en pantalla. Estas se pueden ver a continuación: 
+
 ### Lista con nodos que guardan la información
 ``` c++
 class List{
@@ -57,10 +57,7 @@ class List{
         Node* head;
         void append(string new_name, int new_memory, int new_offset, int new_count, bool new_mark, int new_references) {}
 }
-```
-***
-### Lista de listas
-``` c++
+
 class MatrixNode{
     private: 
         List* element; 
