@@ -30,6 +30,7 @@ listFitness = new List<MatrixNode<int>*>();
 loadFitness(listGenerations->getDataPos(generation));
 ```
 ### Algoritmo para partir y desordenar la imagen del Genetic Puzzle
+```c++
 Matrix<int>* utility(int num, Matrix<int> *matrix)
 {
     List<int> *listInOrder = new List<int>();
@@ -91,4 +92,5 @@ Matrix<int>* utility(int num, Matrix<int> *matrix)
     }
     return matrix;
 }
+```
 ### Algoritmo para leer una matriz de una imagen y desplegarla en pantalla
