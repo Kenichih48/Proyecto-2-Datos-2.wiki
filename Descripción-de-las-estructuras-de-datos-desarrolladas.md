@@ -44,6 +44,7 @@ public:
 };
 
 ```
+La informacion almacenada en los nodos de la lista doblemente enlazada fue utilizada, en el caso del Genetic Puzzle, para tener control de todas las generaciones y su requerida informacion como lista de fitness y lista de posiciones de las imagenes, lista de mutaciones, entre otras
 
 ## Matrices
 
