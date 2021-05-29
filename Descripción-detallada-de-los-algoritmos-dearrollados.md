@@ -12,6 +12,7 @@ El algoritmo como caso inicial siempre intentará ir en la dirección del marco 
 Una vez encontrado la solución, el algoritmo retornará la matriz solución, el cual contiene la ruta, y esta se mostrará en el cliente antes de tirar la bola por la ruta. En el caso de que la solución no exista, el algoritmo lo indicará, y significa que sin importar en qué dirección se lanza la bola, este no llegará al marco.
 
 Demostración de los intentos de ir en cada dirección e ir marcando cada nodo:
+c++
 ```
 // Revisar si el bloque ya es parte de la solución
           if (matriz[x][y] == 1)
@@ -21,19 +22,29 @@ Demostración de los intentos de ir en cada dirección e ir marcando cada nodo:
         matriz[x][y] = 1;
  
         //moverse hacia el marco del jugador
-        if (Backtrack(tabla, x + 1, y, matriz)== true)
+        if (Backtrack(
+                tabla, x + 1, y, sol)
+            == true)
             return true;
  
         //en caso de no poder ir hacia la izquierda, probar hacia abajo
-        if (Backtrack(tabla, x, y + 1, matriz) == true)
+        if (Backtrack(
+                tabla, x, y + 1, sol)
+            == true)
             return true;
+
+
        
         //probar en dirección el marco de la computadora
-        if (Backtrack(tabla, x - 1, y, matriz) == true)
+        if (Backtrack(
+                tabla, x - 1, y, sol)
+            == true)
             return true;
  
         //probar hacia abajo
-        if (Backtrack(tabla, x, y - 1, matriz) == true)
+        if (Backtrack(
+                tabla, x, y - 1, sol)
+            == true)
             return true;
  
         //en caso de que ninguna de las direcciones diera true, el bloque se marca que no es viable y se devuelve, haciendo "backtrack"
