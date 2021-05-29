@@ -63,3 +63,34 @@ Matrix<int>* utility(int num, Matrix<int> *matrix)
 ...
 ```
 ### Algoritmo para leer una matriz de una imagen y desplegarla en pantalla
+
+```c++
+void loadPuzzle(Matrix<int>* matrix)
+{
+    //Clear the previous tempMap and map
+    tempMap.clear();
+    puzzleMap.clear();
+
+    //Travel the matrix
+    for(int i = 0; i < matrix->getRows(); i++)
+    {
+        for(int j = 0; j < matrix->getCols(); j++)
+        {
+            MatrixNode<int>* node = matrix->getNodePos(i,j);
+            tempMap.push_back(node->getData());
+        }
+        puzzleMap.push_back(tempMap);
+        tempMap.clear();
+    }
+}
+
+for (int i = 0; i < puzzleMap.size(); i++) {
+    for (int j = 0; j < puzzleMap[i].size(); j++) {
+         sf::Vector2f positionMap = sf::Vector2f(j * row, i * col);
+         sf::Vector2f rect = sf::Vector2f(row, col);
+         sf::Vector2f positionRect = listPosImages->getDataPos(puzzleMap[i][j]);
+         Piece *p = new Piece(positionMap, puzzleTexture, rect, positionRect);
+         window.draw(p->piece);
+    }
+}
+```
